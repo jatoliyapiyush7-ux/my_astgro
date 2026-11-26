@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASTROMATCH | Zodiac & Career Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>✨ ASTROMATCH</h1>
+        <p>Zodiac & Career Predictor</p>
+    </header>
+
+    <main>
+
+        <!-- Welcome Page -->
+        <section id="welcome" class="card">
+            <div class="moon">🌙</div>
+            <h2>Discover Your Cosmic Identity</h2>
+
+            <p>
+                Discover your zodiac sign, personality,
+                career suggestions and friendship compatibility.
+            </p>
+
+            <button onclick="showForm()">START YOUR JOURNEY ✨</button>
+        </section>
+
+        <!-- Input Page -->
+        <section id="formSection" class="card hidden">
+
+            <h2>Enter Your Details</h2>
+
+            <label>Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label>Date of Birth</label>
+            <input type="date" id="dob">
+
+            <h3>Friend Compatibility (Optional)</h3>
+
+            <label>Friend's Name</label>
+            <input type="text" id="friendName" placeholder="Friend's name">
+
+            <label>Friend's Date of Birth</label>
+            <input type="date" id="friendDob">
+
+            <p id="error" class="error"></p>
+
+            <button onclick="predict()">PREDICT MY FUTURE 🔮</button>
+            <button class="secondary" onclick="goHome()">BACK</button>
+
+        </section>
+
+        <!-- Result Page -->
+        <section id="resultSection" class="card hidden">
+
+            <h2>YOUR COSMIC REPORT</h2>
+
+            <div class="zodiac-symbol" id="symbol"></div>
+
+            <h1 id="zodiacName"></h1>
+
+            <p id="greeting"></p>
+
+            <div class="result-box">
+                <h3>🌟 Personality</h3>
+                <p id="personality"></p>
+            </div>
+
+            <div class="result-box">
+                <h3>💼 Suggested Careers</h3>
+                <p id="career"></p>
+            </div>
+
+            <div id="compatibilityBox" class="result-box hidden">
+                <h3>💜 Friend Compatibility</h3>
+                <h2 id="percentage"></h2>
+                <p id="compatibilityText"></p>
+            </div>
+
+            <p class="disclaimer">
+                Astrology results are for entertainment and
+                self-reflection only.
+            </p>
+
+            <button onclick="restartGame()">PLAY AGAIN 🔄</button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>ASTROMATCH © 2026 | College OE Mela Project</p>
+        <p>Made with ❤️ using HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
